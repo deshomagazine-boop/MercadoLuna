@@ -1,4 +1,4 @@
 Producto 1 cantidad 4
-Producto 2 cantidad 8
+Producto 2 cantidad 5
 Producto 1 cantidad 2
 Producto Pedro cantidad 0
