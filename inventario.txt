@@ -1,3 +1,3 @@
 Producto 1 cantidad 4
 Producto 2 cantidad 3
-Producto 3 cantidad 2
+Producto 1 cantidad 2
